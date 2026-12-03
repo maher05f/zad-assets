@@ -1,0 +1,16 @@
+Public domain: pdsounds.org recordings (Zad Assets, clip-v1)
+
+clip-nature-rain, clip-nature-waves and clip-nature-fire are cut from recordings that pdsounds.org
+published and that Wikimedia Commons keeps with the licence «Public domain»: each Commons page says
+"This work has been released into the public domain by its author", and pdsounds required every
+uploader to release the recordings into the public domain.
+
+- clip-nature-rain:  "Rain" by ezwa (PDSounds record 682)
+  https://commons.wikimedia.org/wiki/File:Rain_(1).ogg
+- clip-nature-waves: "On a pebble beach" by earthcalling
+  https://commons.wikimedia.org/wiki/File:On_a_pebble_beach.ogg
+- clip-nature-fire:  "Dry grass burning in open fireplace" by ezwa (PDSounds record 303)
+  https://commons.wikimedia.org/wiki/File:Dry_grass_burning_in_open_fireplace.ogg
+
+Transferred to Commons by Fæ. Downloaded 2026-12-03. Each file: 60 s, mono AAC, 1.5 s fades,
+loudness-normalised; nothing else changed. No attribution is required; it is given anyway.
