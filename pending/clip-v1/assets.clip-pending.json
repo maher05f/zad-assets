@@ -1,0 +1,50 @@
+[
+  {
+    "id": "clip-nature-wind",
+    "type": "data",
+    "version": 1,
+    "url": "https://github.com/maher05f/zad-assets/releases/download/clip-v1/clip-nature-wind.m4a",
+    "size": 731060,
+    "sha256": "88f8e7af58943169ed00ceeddec6c7ade65fdce4abb9dfcd5124b0ff0f8993da",
+    "license": [
+      {
+        "file": "CC0-1.0.txt",
+        "url": "https://github.com/maher05f/zad-assets/releases/download/clip-v1/CC0-1.0.txt",
+        "size": 7048,
+        "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+      }
+    ]
+  },
+  {
+    "id": "clip-nature-birds",
+    "type": "data",
+    "version": 1,
+    "url": "https://github.com/maher05f/zad-assets/releases/download/clip-v1/clip-nature-birds.m4a",
+    "size": 732120,
+    "sha256": "3c7c0187d3618cbbc3a8e60375efbaf6121e6f4ad19fa02b21e96832e5d92496",
+    "license": [
+      {
+        "file": "CC0-1.0.txt",
+        "url": "https://github.com/maher05f/zad-assets/releases/download/clip-v1/CC0-1.0.txt",
+        "size": 7048,
+        "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+      }
+    ]
+  },
+  {
+    "id": "clip-nature-night",
+    "type": "data",
+    "version": 1,
+    "url": "https://github.com/maher05f/zad-assets/releases/download/clip-v1/clip-nature-night.m4a",
+    "size": 733903,
+    "sha256": "1734b4228263b6b3e8ffb442d5dfc408d4074411cd5df324eb4547b9b9fa0861",
+    "license": [
+      {
+        "file": "CC0-1.0.txt",
+        "url": "https://github.com/maher05f/zad-assets/releases/download/clip-v1/CC0-1.0.txt",
+        "size": 7048,
+        "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+      }
+    ]
+  }
+]
