@@ -425,5 +425,131 @@
   "size": 6040182,
   "sha256": "04ff4de0a75538630b7f7233039a2f8ab2ae1ba9c9457f26e071bc4a4284e221",
   "sourceVersion": "2026-11-03"
+ },
+ {
+  "id": "clip-nature-wind",
+  "type": "data",
+  "version": 1,
+  "url": "https://github.com/maher05f/zad-assets/releases/download/clip-v1/clip-nature-wind.m4a",
+  "size": 731060,
+  "sha256": "88f8e7af58943169ed00ceeddec6c7ade65fdce4abb9dfcd5124b0ff0f8993da",
+  "license": [
+   {
+    "file": "CC0-1.0.txt",
+    "url": "https://github.com/maher05f/zad-assets/releases/download/clip-v1/CC0-1.0.txt",
+    "size": 7048,
+    "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+   }
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Killiney_Hill_Storm_Floris_20250804_1537.ogg",
+  "author": "Karlunun",
+  "uploader": "Karlunun",
+  "sourceLicense": "CC0 1.0",
+  "downloaded": "2026-12-03"
+ },
+ {
+  "id": "clip-nature-birds",
+  "type": "data",
+  "version": 1,
+  "url": "https://github.com/maher05f/zad-assets/releases/download/clip-v1/clip-nature-birds.m4a",
+  "size": 732120,
+  "sha256": "3c7c0187d3618cbbc3a8e60375efbaf6121e6f4ad19fa02b21e96832e5d92496",
+  "license": [
+   {
+    "file": "CC0-1.0.txt",
+    "url": "https://github.com/maher05f/zad-assets/releases/download/clip-v1/CC0-1.0.txt",
+    "size": 7048,
+    "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+   }
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Waidachswald_Oberschefflenz_Abend_20250616_2005.ogg",
+  "author": "Karlunun",
+  "uploader": "Karlunun",
+  "sourceLicense": "CC0 1.0",
+  "downloaded": "2026-12-03"
+ },
+ {
+  "id": "clip-nature-night",
+  "type": "data",
+  "version": 1,
+  "url": "https://github.com/maher05f/zad-assets/releases/download/clip-v1/clip-nature-night.m4a",
+  "size": 733903,
+  "sha256": "1734b4228263b6b3e8ffb442d5dfc408d4074411cd5df324eb4547b9b9fa0861",
+  "license": [
+   {
+    "file": "CC0-1.0.txt",
+    "url": "https://github.com/maher05f/zad-assets/releases/download/clip-v1/CC0-1.0.txt",
+    "size": 7048,
+    "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+   }
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Spring_Peeper_Frogs_(Pseudacris_crucifer)_singing_on_night_of_April_21_of_2019_in_North_Pittston_PA.ogg",
+  "author": "JohnDziak",
+  "uploader": "JohnDziak",
+  "sourceLicense": "CC0 1.0",
+  "downloaded": "2026-12-03"
+ },
+ {
+  "id": "clip-nature-rain",
+  "type": "data",
+  "version": 1,
+  "url": "https://github.com/maher05f/zad-assets/releases/download/clip-v1/clip-nature-rain.m4a",
+  "size": 734881,
+  "sha256": "2ae43ce87bd7e08c61e17e4d701ee56789cd0a62b22967d4efb5b14692995d0c",
+  "license": [
+   {
+    "file": "PUBLIC-DOMAIN-pdsounds.txt",
+    "url": "https://github.com/maher05f/zad-assets/releases/download/clip-v1/PUBLIC-DOMAIN-pdsounds.txt",
+    "size": 1010,
+    "sha256": "3a4de12a7588eebfeb5d4efe28b21a5b1131e4d96befbae20f5ce68894fadf80"
+   }
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Rain_(1).ogg",
+  "author": "ezwa",
+  "uploader": "Fæ",
+  "sourceLicense": "Public domain",
+  "downloaded": "2026-12-03"
+ },
+ {
+  "id": "clip-nature-waves",
+  "type": "data",
+  "version": 1,
+  "url": "https://github.com/maher05f/zad-assets/releases/download/clip-v1/clip-nature-waves.m4a",
+  "size": 742247,
+  "sha256": "80feef3b801f34be2a39611535c6ddbdf0fd3334bb4172e34fe030c8e889c2a0",
+  "license": [
+   {
+    "file": "PUBLIC-DOMAIN-pdsounds.txt",
+    "url": "https://github.com/maher05f/zad-assets/releases/download/clip-v1/PUBLIC-DOMAIN-pdsounds.txt",
+    "size": 1010,
+    "sha256": "3a4de12a7588eebfeb5d4efe28b21a5b1131e4d96befbae20f5ce68894fadf80"
+   }
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:On_a_pebble_beach.ogg",
+  "author": "earthcalling",
+  "uploader": "Fæ",
+  "sourceLicense": "Public domain",
+  "downloaded": "2026-12-03"
+ },
+ {
+  "id": "clip-nature-fire",
+  "type": "data",
+  "version": 1,
+  "url": "https://github.com/maher05f/zad-assets/releases/download/clip-v1/clip-nature-fire.m4a",
+  "size": 763330,
+  "sha256": "91ea102b21f034364c718be49d531d2adde84de258d553dae871764b230815e8",
+  "license": [
+   {
+    "file": "PUBLIC-DOMAIN-pdsounds.txt",
+    "url": "https://github.com/maher05f/zad-assets/releases/download/clip-v1/PUBLIC-DOMAIN-pdsounds.txt",
+    "size": 1010,
+    "sha256": "3a4de12a7588eebfeb5d4efe28b21a5b1131e4d96befbae20f5ce68894fadf80"
+   }
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Dry_grass_burning_in_open_fireplace.ogg",
+  "author": "ezwa",
+  "uploader": "Fæ",
+  "sourceLicense": "Public domain",
+  "downloaded": "2026-12-03"
  }
 ]
