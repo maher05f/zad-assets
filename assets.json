@@ -551,5 +551,34 @@
   "uploader": "Fæ",
   "sourceLicense": "Public domain",
   "downloaded": "2026-12-03"
+ },
+ {
+  "id": "model-background",
+  "type": "model",
+  "version": 1,
+  "url": "https://github.com/maher05f/zad-assets/releases/download/bg-v1/u2netp.onnx",
+  "size": 4574861,
+  "sha256": "309c8469258dda742793dce0ebea8e6dd393174f89934733ecc8b14c76f4ddd8",
+  "minRamGb": 2,
+  "license": [
+   {
+    "file": "LICENSE-U2Net-Apache-2.0.txt",
+    "url": "https://github.com/maher05f/zad-assets/releases/download/bg-v1/LICENSE-U2Net-Apache-2.0.txt",
+    "size": 11357,
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+   },
+   {
+    "file": "LICENSE-rembg-MIT.txt",
+    "url": "https://github.com/maher05f/zad-assets/releases/download/bg-v1/LICENSE-rembg-MIT.txt",
+    "size": 1069,
+    "sha256": "90a3215072968fd304669c5389f04f1274a587abdd0507d99dead0f5511f8999"
+   },
+   {
+    "file": "NOTICE-zad-u2netp.txt",
+    "url": "https://github.com/maher05f/zad-assets/releases/download/bg-v1/NOTICE-zad-u2netp.txt",
+    "size": 1210,
+    "sha256": "c115dc3c30c4e2ba35d09b9c3b7263a47674ed4b9aa55081dad60cf653b60067"
+   }
+  ]
  }
 ]
