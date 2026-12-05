@@ -1,0 +1,20 @@
+Zad's background model (u2netp.onnx), for «الخلفية» in Zad Studio's photo editor
+
+What it is
+- U²-Netp, the small (4.7 MB) version of U²-Net by Xuebin Qin et al. (salient object detection,
+  "U²-Net: Going Deeper with Nested U-Structure for Salient Object Detection", Pattern
+  Recognition 2020). Its repository, xuebinqin/U-2-Net, is under the Apache License 2.0 (its
+  text is beside this notice, LICENSE-U2Net-Apache-2.0.txt).
+- The ONNX file is the one the rembg project publishes, unchanged:
+  https://github.com/danielgatis/rembg/releases/download/v0.0.0/u2netp.onnx
+  MD5 8e83ca70e441ab06c318d82300c84806, as rembg's own code checks it (rembg/sessions/u2netp.py),
+  SHA-256 309c8469258dda742793dce0ebea8e6dd393174f89934733ecc8b14c76f4ddd8, 4,574,861 bytes.
+  rembg is under the MIT License (LICENSE-rembg-MIT.txt).
+- Downloaded and checked on 2026-12-05. Zad's owner approved it (2026-12-05).
+
+What Zad changed
+- Nothing in the file. The app scales the picture to 320 × 320 for the network (from a copy at
+  most 1024 px on its longer side) and scales the mask back up to the picture's full size.
+
+Privacy
+- It runs on the phone. No picture, and nothing about a picture, leaves the device.
