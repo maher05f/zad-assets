@@ -1,0 +1,11 @@
+{
+ "schema": 1,
+ "note": "Debug builds only («زاد تجريبي»): a book's file tried before the official catalog. Remove an entry once the official catalog has it.",
+ "books": {
+  "b_mx1wzyc5gxz9": {
+   "fileUrl": "https://github.com/maher05f/zad-assets/releases/download/library-test/lalakai-source.zip",
+   "sha256": "2650d1b1a30fd41264c31ffb1307eb0635302e2bca284c24c9e7ff5ff6971547",
+   "updatedAt": 1796934227036
+  }
+ }
+}
