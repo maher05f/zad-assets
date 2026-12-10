@@ -1,0 +1,23 @@
+{
+ "replaces": "b_mx1wzyc5gxz9 in catalog/library.json (fileUrl, sha256, updatedAt only)",
+ "entry": {
+  "id": "b_mx1wzyc5gxz9",
+  "createdAt": 1795961318549,
+  "author": "أبو القاسم هبة الله بن الحسن بن منصور الطبري اللالكائي",
+  "order": 26,
+  "coverText": "",
+  "chaptersCount": null,
+  "sectionId": "s_aqeedah",
+  "coverColor": "#2E6B4A",
+  "fileUrl": "https://github.com/maher05f/zad-assets/releases/download/library-v1/lalakai-source.zip",
+  "visible": true,
+  "featured": false,
+  "format": "zip",
+  "sha256": "2650d1b1a30fd41264c31ffb1307eb0635302e2bca284c24c9e7ff5ff6971547",
+  "tags": [],
+  "title": "شرح أصول اعتقاد أهل السنة والجماعة",
+  "forceNew": false,
+  "updatedAt": 1796918400000,
+  "description": ""
+ }
+}
