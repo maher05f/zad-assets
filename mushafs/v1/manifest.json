@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "packs": [
+    {
+      "id": "tajweed",
+      "version": 1,
+      "downloadBytes": 677690,
+      "installedBytes": 2953292,
+      "files": [
+        {
+          "file": "hafs.json",
+          "bytes": 1699919,
+          "sha256": "a05b615bbd1a0654150b78cec4b25ecb69fceb96d78057eb0ac09366ba0ca110",
+          "gz": "hafs.json.gz",
+          "gzBytes": 337948,
+          "gzSha256": "cad6122971381930de8599a466140fec431b84cbdbbb5bb638552ed5b4c4a832"
+        },
+        {
+          "file": "hafs-tajweed.json",
+          "bytes": 951977,
+          "sha256": "f5e1eff981cfa73c9ef96238e48b896c6ba25ad37e3345b7e78ca4b6f709b824",
+          "gz": "hafs-tajweed.json.gz",
+          "gzBytes": 191012,
+          "gzSha256": "ad69fc4df64e1aac0281f09cc2f83decfb7b6f5ae3074e0a6195127429639502"
+        },
+        {
+          "file": "UthmanicHafs-v-3.0.ttf",
+          "bytes": 301396,
+          "sha256": "5c47602425fb4190327ab9e1a2e8ed2f53dceaf595d8ccc29ac32b8b209ad398",
+          "gz": "UthmanicHafs-v-3.0.ttf.gz",
+          "gzBytes": 148730,
+          "gzSha256": "2e1b224ad68fc8b64c10458ce62ce64cabaebf8b6ad6bd3d6c6ca8870ae597a2"
+        }
+      ]
+    },
+    {
+      "id": "warsh",
+      "version": 1,
+      "downloadBytes": 503451,
+      "installedBytes": 2146425,
+      "files": [
+        {
+          "file": "warsh.json",
+          "bytes": 1747445,
+          "sha256": "f3935619e985657e73f2da0d10181daa8a47420422a5a7a3314f3a07903cd6e9",
+          "gz": "warsh.json.gz",
+          "gzBytes": 343968,
+          "gzSha256": "f7c4ce46219ff60d1e5ffe9d595ef9c90bd28e73651d7eac9516e37a95b6b211"
+        },
+        {
+          "file": "map-hafs-warsh.json",
+          "bytes": 147552,
+          "sha256": "bd6020ec09343b4cf216c7bae2a896a9f934d58454259dae1edb0de2eff11c5c",
+          "gz": "map-hafs-warsh.json.gz",
+          "gzBytes": 34771,
+          "gzSha256": "ec378dd95c1673bc8e4e4b85414b9113080c457da5dc8ffea6518f3757396238"
+        },
+        {
+          "file": "UthmanicWarsh-v-3.0.ttf",
+          "bytes": 251428,
+          "sha256": "b644f1c6665baa95c9c0ab40b01a7f3e89edc42a0f50d3b244318a843bec81a9",
+          "gz": "UthmanicWarsh-v-3.0.ttf.gz",
+          "gzBytes": 124712,
+          "gzSha256": "4b190dee2b364aab6f61d0b144bf6f0a8c0490f6c0bd9dcc8bd5e800e1fce75e"
+        }
+      ]
+    }
+  ]
+}
