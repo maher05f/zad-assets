@@ -1,0 +1,31 @@
+# ترجمة أخبار زاد. يُنسخ هذا الملف إلى zad-assets/.github/workflows/ على الفرع الرئيسي،
+# وتُنسخ run.mjs والمجلد engines إلى zad-assets/tools/news-translate/.
+# لا يشغّله إلا من يملك توكن كتابة على المستودع: اللوحة ترسل الحدث بتوكن المسؤول الموجود في ذاكرة صفحته.
+name: news-translate
+
+on:
+  repository_dispatch:
+    types: [news-translate]
+
+permissions: {}
+
+# طلب بعد طلب: الحد المجاني على عدد الطلبات في الدقيقة
+concurrency:
+  group: news-translate
+
+jobs:
+  translate:
+    permissions:
+      contents: write   # ليكتب الترجمات على الفرع news-translations، ولا يكتب على الفرع الرئيسي
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+          sparse-checkout: tools/news-translate
+      - name: Translate
+        run: node tools/news-translate/run.mjs
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
